@@ -44,7 +44,7 @@
     "description": "סטקייה כשרה ומטבח ביתי",
     "url": "https://origlisko-dot.github.io/etzel-shmulik/",
     "image": "https://origlisko-dot.github.io/etzel-shmulik/img/og.jpg",
-    "hasMenu": "https://origlisko-dot.github.io/etzel-shmulik/#menu",
+    "hasMenu": "https://origlisko-dot.github.io/etzel-shmulik/menu.html",
     "acceptsReservations": false,
     "servesCuisine": ["גריל", "שיפודים", "אוכל ביתי"],
     "telephone": "+972-4-8266222",
@@ -67,8 +67,9 @@
     }]
   }
   </script>
-  <script type="module" crossorigin src="./assets/index-C-olpiGU.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-DicslDtF.css">
+  <script type="module" crossorigin src="./assets/main-DyUDd9VI.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/chrome-CuLsYdXJ.js">
+  <link rel="stylesheet" crossorigin href="./assets/chrome-CpyjkLZD.css">
 </head>
 <body>
   <a class="skip" href="#main">דילוג לתוכן</a>
@@ -77,17 +78,22 @@
   <div class="ld" aria-hidden="true"><img src="img/logo-hero.svg" width="900" height="552" alt=""><i></i></div>
 
   <header class="bar">
-    <a class="bar__brand" href="#top" aria-label="אצל שמוליק, לראש העמוד"><img src="img/logo-hero.svg" width="900" height="552" alt=""></a>
     <nav class="bar__nav" id="nav" aria-label="ניווט ראשי">
       <a href="#dishes">המנות</a>
-      <a href="#menu">תפריט</a>
+      <a href="menu.html">התפריט המלא</a>
+      <a href="gallery.html">גלריה</a>
       <a href="#home">אוכל של בית</a>
       <a href="#reviews">ביקורות</a>
       <a href="#visit">איך מגיעים</a>
     </nav>
     <button class="bar__menu" type="button" aria-expanded="false" aria-controls="nav"><span aria-hidden="true"></span>תפריט</button>
-    <a class="btn btn--small" href="https://www.10bis.co.il/next/restaurants/menu/delivery/41049/%D7%90%D7%A6%D7%9C-%D7%A9%D7%9E%D7%95%D7%9C%D7%99%D7%A7" target="_blank" rel="noopener">להזמנת משלוח</a>
+    <a class="bar__brand" href="#top" aria-label="אצל שמוליק, לעמוד הבית"><img src="img/logo-hero.svg" width="900" height="552" alt=""></a>
+    <div class="bar__end">
+      <span class="open-now" data-open-now hidden></span>
+      <a class="btn btn--small" href="https://www.10bis.co.il/next/restaurants/menu/delivery/41049/%D7%90%D7%A6%D7%9C-%D7%A9%D7%9E%D7%95%D7%9C%D7%99%D7%A7" target="_blank" rel="noopener"><span class="lg">להזמנת משלוח</span><span class="sm">להזמין</span></a>
+    </div>
   </header>
+
 
   <main id="main">
     <!-- 1. the opening film: coals glowing under the skewers. The scroll is the playhead. -->
@@ -99,7 +105,7 @@
           <p class="hero__lead">שיפודים על פחמים, סלטים טריים ותבשילים של בית.</p>
           <div class="hero__actions">
             <a class="btn" href="https://www.10bis.co.il/next/restaurants/menu/delivery/41049/%D7%90%D7%A6%D7%9C-%D7%A9%D7%9E%D7%95%D7%9C%D7%99%D7%A7" target="_blank" rel="noopener">להזמנת משלוח</a>
-            <a class="btn btn--line" href="#menu">לתפריט</a>
+            <a class="btn btn--line" href="menu.html">לתפריט</a>
           </div>
           <ul class="facts"><li>א׳ עד ה׳ <bdi dir="ltr">11:30–16:00</bdi></li><li>כשר</li><li>קניון G, יקנעם עילית</li></ul>
         </div>
@@ -115,7 +121,7 @@
     <section class="about" aria-labelledby="about-title">
       <div class="wrap about__grid">
         <div class="about__copy">
-          <h2 class="display" id="about-title" data-rise>סטקייה ומטבח ביתי, בקניון G ביקנעם.</h2>
+          <h2 class="display" id="about-title" data-split>סטקייה ומטבח ביתי, בקניון G ביקנעם.</h2>
           <p data-rise>בוחרים שיפוד ומקבלים אותו בצלחת, או בלאפה, בבאגט או בפיתה. לצד המנגל מתבשלים כאן סירים, ומנות היום מתחלפות.</p>
           <dl class="trio" data-rise>
             <div><dt>שעות</dt><dd>ראשון עד חמישי<br><bdi dir="ltr">11:30–16:00</bdi></dd></div>
@@ -164,38 +170,22 @@
       </div>
     </section>
 
-    <!-- 5. the menu, to read -->
-    <section class="menu" id="menu" aria-labelledby="menu-title">
-      <div class="wrap">
-        <h2 class="display" id="menu-title" data-rise>התפריט</h2>
-        <p class="menu__lead" data-rise>בוחרים שיפוד ומקבלים אותו בצלחת, או בלאפה, בבאגט או בפיתה.</p>
-        <div class="groups">
-          <article class="group" aria-labelledby="g-plate" data-rise>
-            <header><h3 id="g-plate">בצלחת</h3><p>2 תוספות ו-2 סלטים לבחירה</p></header>
-            <ul><li>שיפודי פרגית</li><li>שיפודי קבב</li><li>שיפודי חזה עוף</li><li>נקניקיות מרגז</li><li>שיפודי כבד עוף</li><li>שניצל</li></ul>
-          </article>
-          <article class="group" aria-labelledby="g-bread" data-rise>
-            <header><h3 id="g-bread">לאפה · באגט · פיתה</h3><p>עם צ׳יפס וסלטים</p></header>
-            <ul><li>שניצל</li><li>קבב</li><li>פרגית</li><li>נקניקיות מרגז</li><li>חזה עוף</li><li>כבד עוף על האש</li></ul>
-          </article>
-          <article class="group group--wide" id="g-home" aria-labelledby="g-home-t" data-rise>
-            <header><h3 id="g-home-t">עיקריות של בית</h3><p>מנות היום, מתחלפות</p></header>
-            <ul class="two"><li>פרגית על האש</li><li>קבב על האש</li><li>חזה עוף על האש</li><li>שניצל ביתי</li><li>כרעיים עוף אפויים בתנור</li><li>סיני עוף מוקפץ עם ירקות</li><li>דג פילה מושט אפוי פיקנטי</li><li>קציצות בקר אפויות ברוטב עגבניות</li><li>כבד עוף על האש</li></ul>
-          </article>
-          <article class="group group--wide" aria-labelledby="g-drinks" data-rise>
-            <header><h3 id="g-drinks">שתייה</h3></header>
-            <ul class="two"><li>מים מינרליים</li><li>סודה</li><li>פחית קוקה קולה / קולה זירו</li><li>פריגת ענבים / תפוזים / אשכוליות</li><li>בקבוק קוקה קולה / ספרייט</li></ul>
-          </article>
-        </div>
-        <p class="fineprint">המנות לפי תפריט המשלוחים בתן ביס, נובמבר 2026</p>
+    <!-- 5. the menu has its own page: here, the dishes' names run past in two rows, and one way in -->
+    <section class="tease" id="menu" aria-labelledby="tease-title">
+      <p class="tease__row" aria-hidden="true"><span>שיפודי פרגית · קבב · חזה עוף · מרגז · כבד עוף · שניצל · שיפודי פרגית · קבב · חזה עוף · מרגז · כבד עוף · שניצל ·</span></p>
+      <div class="wrap tease__copy">
+        <h2 class="display" id="tease-title" data-split>כל התפריט, בעמוד אחד.</h2>
+        <p data-rise>שיפודים בצלחת או בלחם, עיקריות של בית שמתחלפות, ושתייה.</p>
+        <a class="btn" href="menu.html" data-rise>לתפריט המלא</a>
       </div>
+      <p class="tease__row tease__row--line" aria-hidden="true"><span>קציצות ברוטב · דג פילה · עוף מוקפץ · כרעיים בתנור · קובה · לאפה · באגט · פיתה · קציצות ברוטב · דג פילה · עוף מוקפץ · כרעיים בתנור · קובה ·</span></p>
     </section>
 
     <!-- 6. home cooking: the page stops going down and the pots pass sideways -->
     <section class="pan" id="home" aria-labelledby="home-title">
       <div class="pan__pin">
         <header class="pan__head wrap">
-          <h2 class="display" id="home-title">אוכל של בית</h2>
+          <h2 class="display" id="home-title" data-split>אוכל של בית</h2>
           <p>לצד המנגל מתבשלים כאן סירים. מנות היום מתחלפות, אז שווה לשאול מה יש היום.</p>
         </header>
         <ul class="pan__track">
@@ -206,6 +196,7 @@
           <li><img src="img/home-kubbeh-1200.webp" srcset="img/home-kubbeh-640.webp 640w, img/home-kubbeh-1200.webp 1200w" sizes="(min-width: 800px) 44vw, 78vw" width="1200" height="800" alt="קובה" loading="lazy"><p>קובה</p></li>
           <li><img src="img/home-sides-1200.webp" srcset="img/home-sides-640.webp 640w, img/home-sides-1200.webp 1200w" sizes="(min-width: 800px) 44vw, 78vw" width="1200" height="800" alt="תוספות: אורז, אפונה וגזר, תפוחי אדמה" loading="lazy"><p>תוספות חמות: אורז, שעועית ירוקה, אפונה וגזר, תפוחי אדמה</p></li>
         </ul>
+        <div class="pan__line wrap" aria-hidden="true"><i></i></div>
       </div>
     </section>
 
@@ -222,7 +213,7 @@
     <!-- 8. what customers say -->
     <section class="reviews" id="reviews" aria-labelledby="reviews-title">
       <div class="wrap">
-        <h2 class="display" id="reviews-title" data-rise>מה אומרים מי שאכל</h2>
+        <h2 class="display" id="reviews-title" data-split>מה אומרים מי שאכל</h2>
         <dl class="scores" data-rise>
           <div><dt>Google</dt><dd><b data-count="4.9">4.9</b><span>מתוך 5 · 34 ביקורות</span></dd></div>
           <div><dt>תן ביס</dt><dd><b data-count="4.6">4.6</b><span>מתוך 5 · 770 דירוגים</span></dd></div>
@@ -230,9 +221,9 @@
         </dl>
         <p class="fineprint">הדירוגים נכונים לנובמבר 2026.</p>
         <div class="quotes">
-          <figure data-rise><blockquote>הזמנו בגט עם שיפוד קבב ושיפוד פרגית, סלטים וצ׳יפס. קיבלנו מרק על חשבון הבית, טעים מאוד. ממש הרגשנו שהבשר והסלטים טריים, הקבב ממש ממש טוב!</blockquote><figcaption>eran.nevian · Zap Rest</figcaption></figure>
-          <figure data-rise><blockquote>לקחנו פרגית ממולאת באורז וחמוציות, מנה מעולה שהבן הבררן שלי אהב. הכול טרי, הסלטים חופשי. בקיצור, ממליצה מאוד.</blockquote><figcaption>daphna.gecht · Zap Rest</figcaption></figure>
-          <figure data-rise><blockquote>מסעדה מצוינת ונקייה. מנות גדולות מאוד במחירים נמוכים. שירות מצוין ואדיב. חובה להיכנס.</blockquote><figcaption>golan.m · איזי</figcaption></figure>
+          <figure data-rise class="quote"><blockquote>הזמנו בגט עם שיפוד קבב ושיפוד פרגית, סלטים וצ׳יפס. קיבלנו מרק על חשבון הבית, טעים מאוד. ממש הרגשנו שהבשר והסלטים טריים, הקבב ממש ממש טוב!</blockquote><figcaption>eran.nevian · Zap Rest</figcaption></figure>
+          <figure data-rise class="quote"><blockquote>לקחנו פרגית ממולאת באורז וחמוציות, מנה מעולה שהבן הבררן שלי אהב. הכול טרי, הסלטים חופשי. בקיצור, ממליצה מאוד.</blockquote><figcaption>daphna.gecht · Zap Rest</figcaption></figure>
+          <figure data-rise class="quote"><blockquote>מסעדה מצוינת ונקייה. מנות גדולות מאוד במחירים נמוכים. שירות מצוין ואדיב. חובה להיכנס.</blockquote><figcaption>golan.m · איזי</figcaption></figure>
         </div>
       </div>
     </section>
@@ -253,54 +244,60 @@
       </div>
     </section>
 
-    <section class="info" aria-label="פרטים וקישורים">
-      <div class="wrap">
-        <dl class="info__facts">
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap site-foot__top">
+      <div class="site-foot__brand">
+        <a class="site-foot__logo" href="#top" aria-label="אצל שמוליק, לעמוד הבית"><img src="img/logo-hero.svg" width="900" height="552" alt="" loading="lazy"></a>
+        <p>סטקייה ומטבח ביתי. שיפודים על פחמים, סלטים טריים ותבשילים של בית.</p>
+        <a class="btn btn--small" href="https://www.10bis.co.il/next/restaurants/menu/delivery/41049/%D7%90%D7%A6%D7%9C-%D7%A9%D7%9E%D7%95%D7%9C%D7%99%D7%A7" target="_blank" rel="noopener">להזמנת משלוח</a>
+      </div>
+      <div class="site-foot__col">
+        <h2>ביקור</h2>
+        <dl>
           <div><dt>כתובת</dt><dd>התמר 2, קניון G, יקנעם עילית</dd></div>
           <div><dt>שעות</dt><dd>ראשון עד חמישי <bdi dir="ltr">11:30–16:00</bdi>. שישי ושבת סגור</dd></div>
           <div><dt>כשרות</dt><dd>כשר</dd></div>
-          <div><dt>קייטרינג</dt><dd>לאירוח בבית ובעבודה: <a href="tel:0506672228"><bdi dir="ltr">050-6672228</bdi></a></dd></div>
+          <div><dt>עכשיו</dt><dd><span class="open-now" data-open-now hidden></span></dd></div>
         </dl>
-        <nav class="links" aria-label="אצל שמוליק ברשת">
-          <div>
-            <h3>להזמין</h3>
-            <ul>
-              <li><a href="https://www.10bis.co.il/next/restaurants/menu/delivery/41049/%D7%90%D7%A6%D7%9C-%D7%A9%D7%9E%D7%95%D7%9C%D7%99%D7%A7" target="_blank" rel="noopener">תן ביס <small>משלוחים ואיסוף</small></a></li>
-              <li><a href="tel:048266222">טלפון <small><bdi dir="ltr">04-8266222</bdi></small></a></li>
-              <li><a href="tel:0506672228">קייטרינג <small><bdi dir="ltr">050-6672228</bdi></small></a></li>
-            </ul>
-          </div>
-          <div>
-            <h3>לעקוב</h3>
-            <ul>
-              <li><a href="https://www.instagram.com/etzel_shmulik/" target="_blank" rel="noopener">אינסטגרם <small><bdi dir="ltr">@etzel_shmulik</bdi></small></a></li>
-            </ul>
-          </div>
-          <div>
-            <h3>ביקורות</h3>
-            <ul>
-              <li><a href="https://www.google.com/maps/search/?api=1&query=%D7%90%D7%A6%D7%9C+%D7%A9%D7%9E%D7%95%D7%9C%D7%99%D7%A7+%D7%94%D7%AA%D7%9E%D7%A8+2+%D7%99%D7%A7%D7%A0%D7%A2%D7%9D+%D7%A2%D7%99%D7%9C%D7%99%D7%AA" target="_blank" rel="noopener">גוגל</a></li>
-              <li><a href="https://easy.co.il/page/10129631" target="_blank" rel="noopener">איזי</a></li>
-              <li><a href="https://www.rest.co.il/rest/80371344/" target="_blank" rel="noopener">Rest</a></li>
-            </ul>
-          </div>
-          <div>
-            <h3>להגיע</h3>
-            <ul>
-              <li><a href="https://waze.com/ul?q=%D7%90%D7%A6%D7%9C%20%D7%A9%D7%9E%D7%95%D7%9C%D7%99%D7%A7%20%D7%94%D7%AA%D7%9E%D7%A8%202%20%D7%99%D7%A7%D7%A0%D7%A2%D7%9D%20%D7%A2%D7%99%D7%9C%D7%99%D7%AA&navigate=yes" target="_blank" rel="noopener">Waze</a></li>
-              <li><a href="https://www.google.com/maps/search/?api=1&query=%D7%90%D7%A6%D7%9C+%D7%A9%D7%9E%D7%95%D7%9C%D7%99%D7%A7+%D7%94%D7%AA%D7%9E%D7%A8+2+%D7%99%D7%A7%D7%A0%D7%A2%D7%9D+%D7%A2%D7%99%D7%9C%D7%99%D7%AA" target="_blank" rel="noopener">גוגל מפות</a></li>
-            </ul>
-          </div>
-        </nav>
-        <p class="info__more">מכבדים תן ביס וסיבוס</p>
       </div>
-    </section>
-  </main>
-
-  <footer class="foot">
-    <a class="foot__brand" href="#top" aria-label="אצל שמוליק, לראש העמוד"><img src="img/logo-hero.svg" width="900" height="552" alt="" loading="lazy"></a>
-    <p>סטקייה ומטבח ביתי · התמר 2, קניון G, יקנעם עילית · <a href="tel:048266222"><bdi dir="ltr">04-8266222</bdi></a></p>
+      <div class="site-foot__col">
+        <h2>להזמין</h2>
+        <ul>
+          <li><a href="https://www.10bis.co.il/next/restaurants/menu/delivery/41049/%D7%90%D7%A6%D7%9C-%D7%A9%D7%9E%D7%95%D7%9C%D7%99%D7%A7" target="_blank" rel="noopener">תן ביס <small>משלוחים ואיסוף</small></a></li>
+          <li><a href="tel:048266222">טלפון <small><bdi dir="ltr">04-8266222</bdi></small></a></li>
+          <li><a href="tel:0506672228">קייטרינג <small><bdi dir="ltr">050-6672228</bdi></small></a></li>
+          <li><a href="menu.html">התפריט המלא</a></li>
+          <li><a href="gallery.html">גלריה</a></li>
+        </ul>
+      </div>
+      <div class="site-foot__col">
+        <h2>ברשת ובדרך</h2>
+        <ul>
+          <li><a href="https://www.instagram.com/etzel_shmulik/" target="_blank" rel="noopener">אינסטגרם <small><bdi dir="ltr">@etzel_shmulik</bdi></small></a></li>
+          <li><a href="https://www.google.com/maps/search/?api=1&query=%D7%90%D7%A6%D7%9C+%D7%A9%D7%9E%D7%95%D7%9C%D7%99%D7%A7+%D7%94%D7%AA%D7%9E%D7%A8+2+%D7%99%D7%A7%D7%A0%D7%A2%D7%9D+%D7%A2%D7%99%D7%9C%D7%99%D7%AA" target="_blank" rel="noopener">ביקורות בגוגל</a></li>
+          <li><a href="https://easy.co.il/page/10129631" target="_blank" rel="noopener">איזי</a> · <a href="https://www.rest.co.il/rest/80371344/" target="_blank" rel="noopener">Rest</a></li>
+          <li><a href="https://waze.com/ul?q=%D7%90%D7%A6%D7%9C%20%D7%A9%D7%9E%D7%95%D7%9C%D7%99%D7%A7%20%D7%94%D7%AA%D7%9E%D7%A8%202%20%D7%99%D7%A7%D7%A0%D7%A2%D7%9D%20%D7%A2%D7%99%D7%9C%D7%99%D7%AA&navigate=yes" target="_blank" rel="noopener">ניווט ב-Waze</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="site-foot__base">
+      <div class="wrap site-foot__base-in">
+        <span>אצל שמוליק · כל הזכויות שמורות</span>
+        <span class="sig">האתר נבנה ועוצב ע״י <svg role="img" aria-label="OG" viewBox="0 0 44 32" width="22" height="16" fill="none" stroke="currentColor" stroke-width="2.8"><path d="M39.43 9.31A10 10 0 0 0 22 16a10 10 0 0 1-20 0 10 10 0 0 1 20 0 10 10 0 0 0 20 0"/><path d="M43.4 16h-10" stroke="#e2c070"/></svg> <span dir="ltr">© 2026</span></span>
+        <span>מכבדים תן ביס וסיבוס</span>
+      </div>
+    </div>
   </footer>
+
+
+  <div class="dock" aria-label="הזמנה מהירה">
+    <a class="btn" href="https://www.10bis.co.il/next/restaurants/menu/delivery/41049/%D7%90%D7%A6%D7%9C-%D7%A9%D7%9E%D7%95%D7%9C%D7%99%D7%A7" target="_blank" rel="noopener">להזמנת משלוח</a>
+    <a class="btn btn--line" href="tel:048266222">להתקשר</a>
+  </div>
+  <button class="to-top" type="button" aria-label="חזרה לראש העמוד"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+
 
 </body>
 </html>
