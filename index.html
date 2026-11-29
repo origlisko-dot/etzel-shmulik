@@ -68,9 +68,10 @@
     }]
   }
   </script>
-  <script type="module" crossorigin src="./assets/main-Ca65Kxyw.js"></script>
-  <link rel="modulepreload" crossorigin href="./assets/chrome-BuvkFc0Q.js">
-  <link rel="stylesheet" crossorigin href="./assets/chrome-D0Ys3sJG.css">
+  <script type="module" crossorigin src="./assets/main-Bp_iDSFa.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/gsap-Dm7UF3sG.js">
+  <link rel="modulepreload" crossorigin href="./assets/chrome-Ce3zo_7S.js">
+  <link rel="stylesheet" crossorigin href="./assets/chrome-CVfm3cMW.css">
 </head>
 <body>
   <a class="skip" href="#main">דילוג לתוכן</a>
@@ -156,6 +157,18 @@
       </div>
     </section>
 
+    <!-- 3b. DRAFT, not approved yet: one real 3D plate the visitor turns with a finger or the mouse.
+         Hidden unless the address has ?plate3d (site.js shows it and loads src/stage3d.js only then). -->
+    <section class="spin" id="spin" aria-labelledby="spin-title" hidden>
+      <div class="wrap spin__grid">
+        <div class="spin__copy">
+          <h2 class="display" id="spin-title">קבב בצלחת, מכל צד.</h2>
+          <p>שני שיפודי קבב מהמנגל, עם אורז ואפונה. גררו את הצלחת כדי לסובב אותה.</p>
+        </div>
+        <div class="spin__stage"><canvas aria-label="צלחת קבב בתלת־ממד, אפשר לסובב בגרירה"></canvas><span class="spin__hint" aria-hidden="true">גררו לסיבוב</span></div>
+      </div>
+    </section>
+
     <!-- 4. one sandwich, close: the film plays inside a window while the page keeps reading beside it -->
     <section class="tall film window" aria-labelledby="window-title">
       <div class="sticky">
@@ -212,16 +225,23 @@
       <div class="wrap">
         <h2 class="display" id="reviews-title" data-split>מה אומרים מי שאכל</h2>
         <dl class="scores" data-rise>
-          <div><dt>Google</dt><dd><b data-count="4.9">4.9</b><span>מתוך 5 · 34 ביקורות</span></dd></div>
-          <div><dt>תן ביס</dt><dd><b data-count="4.6">4.6</b><span>מתוך 5 · 770 דירוגים</span></dd></div>
-          <div><dt>איזי</dt><dd><b data-count="8.4">8.4</b><span>מתוך 10 · 804 הצבעות</span></dd></div>
+          <div><dt>Google</dt><dd><b data-count="4.9">4.9</b><span>מתוך 5 · 37 ביקורות</span></dd></div>
+          <div><dt>תן ביס</dt><dd><b data-count="4.6">4.6</b><span>מתוך 5 · 776 דירוגים</span></dd></div>
+          <div><dt>איזי</dt><dd><b data-count="8.4">8.4</b><span>מתוך 10 · 812 הצבעות</span></dd></div>
         </dl>
-        <p class="fineprint">הדירוגים נכונים לנובמבר 2026.</p>
-        <div class="quotes">
-          <figure data-rise class="quote"><blockquote>הזמנו בגט עם שיפוד קבב ושיפוד פרגית, סלטים וצ׳יפס. קיבלנו מרק על חשבון הבית, טעים מאוד. ממש הרגשנו שהבשר והסלטים טריים, הקבב ממש ממש טוב!</blockquote><figcaption>eran.nevian · Zap Rest</figcaption></figure>
-          <figure data-rise class="quote"><blockquote>לקחנו פרגית ממולאת באורז וחמוציות, מנה מעולה שהבן הבררן שלי אהב. הכול טרי, הסלטים חופשי. בקיצור, ממליצה מאוד.</blockquote><figcaption>daphna.gecht · Zap Rest</figcaption></figure>
-          <figure data-rise class="quote"><blockquote>מסעדה מצוינת ונקייה. מנות גדולות מאוד במחירים נמוכים. שירות מצוין ואדיב. חובה להיכנס.</blockquote><figcaption>golan.m · איזי</figcaption></figure>
+        <p class="fineprint">הדירוגים נכונים לנובמבר 2026. הציטוטים מתוך ביקורות אמיתיות, בקיצור קל.</p>
+        <!-- real reviews (Google, Zap Rest, Easy), trimmed and lightly punctuated, words unchanged. Phone: a sideways strip; wide: columns. -->
+        <div class="quotes" role="list">
+          <figure data-rise class="quote quote--big" role="listitem"><blockquote>הקבב הכי טעים בארץ</blockquote><figcaption><i aria-label="5 כוכבים">★★★★★</i><bdi>יצחק יברקן</bdi> · Google</figcaption></figure>
+          <figure data-rise class="quote" role="listitem"><blockquote>איזה אוכל טעים! המחירים מעולים ושירות עם כזה חיוך, ממש מקום מעולה. יש גריל מעולה, מלא סלטים, מרק מעולה, הכל מנות גדולות שוות.</blockquote><figcaption><i aria-label="5 כוכבים">★★★★★</i><bdi>לילוש לילוש</bdi> · Google</figcaption></figure>
+          <figure data-rise class="quote" role="listitem"><blockquote>הזמנו בגט עם שיפוד קבב ושיפוד פרגית, סלטים וצ׳יפס. קיבלנו מרק על חשבון הבית, טעים מאוד. ממש הרגשנו שהבשר והסלטים טריים, הקבב ממש ממש טוב!</blockquote><figcaption><i aria-label="5 כוכבים">★★★★★</i><bdi>erannevian</bdi> · Zap Rest</figcaption></figure>
+          <figure data-rise class="quote" role="listitem"><blockquote>מקום מקסים ומשפחתי, אוכל ברמה גבוהה, תמיד טרי. השירות מעולה, הבחירה הקבועה לארוחת הצהריים.</blockquote><figcaption><i aria-label="5 כוכבים">★★★★★</i><bdi>Nir Mizrahi</bdi> · Google</figcaption></figure>
+          <figure data-rise class="quote" role="listitem"><blockquote>הזמנו כקייטרינג למספר ימים בשבעה, ופשוט היה נקודת אור מנחמת בימים לא פשוטים. תודה רבה!</blockquote><figcaption><i aria-label="5 כוכבים">★★★★★</i><bdi>Roi Zarochinsky</bdi> · Google</figcaption></figure>
+          <figure data-rise class="quote" role="listitem"><blockquote>לקחנו פרגית ממולאת באורז וחמוציות, מנה מעולה שהבן הבררן שלי אהב. הכול טרי, הסלטים חופשי. בקיצור, ממליצה מאוד.</blockquote><figcaption><i aria-label="5 כוכבים">★★★★★</i><bdi>daphna.gecht</bdi> · Zap Rest</figcaption></figure>
+          <figure data-rise class="quote" role="listitem"><blockquote>הרבה זמן שלא הייתי במקום עם יחס כל כך חם, אווירה ביתית ואוכל מטורף. ממליץ מאוד.</blockquote><figcaption><i aria-label="5 כוכבים">★★★★★</i><bdi>ArieLR</bdi> · Google</figcaption></figure>
+          <figure data-rise class="quote" role="listitem"><blockquote>מנות גדולות מאוד במחירים נמוכים. שירות מצויין ואדיב.</blockquote><figcaption><bdi>golan.m</bdi> · איזי</figcaption></figure>
         </div>
+        <p class="reviews__more"><a href="https://maps.google.com/?cid=17868923020059581478" target="_blank" rel="noopener">לכל הביקורות בגוגל ←</a></p>
       </div>
     </section>
 
