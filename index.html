@@ -67,9 +67,10 @@
     }]
   }
   </script>
-  <script type="module" crossorigin src="./assets/main-DdxgsNOF.js"></script>
-  <link rel="modulepreload" crossorigin href="./assets/chrome-oPi9ch8B.js">
-  <link rel="stylesheet" crossorigin href="./assets/chrome-DgePXdqs.css">
+  <script type="module" crossorigin src="./assets/main-Dg5EIL89.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/gsap-Dm7UF3sG.js">
+  <link rel="modulepreload" crossorigin href="./assets/chrome-KVpCojoI.js">
+  <link rel="stylesheet" crossorigin href="./assets/chrome-4xV9Kn2J.css">
 </head>
 <body>
   <a class="skip" href="#main">דילוג לתוכן</a>
@@ -155,15 +156,15 @@
       </div>
     </section>
 
-    <!-- 3b. DRAFT, not approved yet: one real 3D plate the visitor turns with a finger or the mouse.
-         Hidden; on the dev server ?plate3d shows it (site.js). The live build leaves it out until approved. -->
-    <section class="spin" id="spin" aria-labelledby="spin-title" hidden>
+    <!-- 3b. one real 3D plate the visitor turns with a finger or the mouse (approved by Ori 2026-11-29).
+         three.js and the model (model/kebab-rice.glb) are fetched only when the section comes near (site.js). -->
+    <section class="spin" id="spin" aria-labelledby="spin-title">
       <div class="wrap spin__grid">
         <div class="spin__copy">
           <h2 class="display" id="spin-title">קבב בצלחת, מכל צד.</h2>
           <p>שני שיפודי קבב מהמנגל, עם אורז ואפונה. גררו את הצלחת כדי לסובב אותה.</p>
         </div>
-        <div class="spin__stage"><canvas aria-label="צלחת קבב בתלת־ממד, אפשר לסובב בגרירה"></canvas><span class="spin__hint" aria-hidden="true">גררו לסיבוב</span></div>
+        <div class="spin__stage"><img class="spin__still" src="img/plate-kebab-rice-1200.webp" width="1200" height="642" alt="צלחת קבב עם אורז ואפונה" loading="lazy"><canvas aria-label="צלחת קבב בתלת־ממד, אפשר לסובב בגרירה"></canvas><span class="spin__hint" aria-hidden="true">גררו לסיבוב</span></div>
       </div>
     </section>
 
