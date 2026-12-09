@@ -10,6 +10,7 @@
        vite.config.js); the site:start/end block is left out until that address is set -->
   <link rel="canonical" href="https://origlisko-dot.github.io/etzel-shmulik/">
   <meta property="og:url" content="https://origlisko-dot.github.io/etzel-shmulik/">
+
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="אצל שמוליק">
   <meta property="og:locale" content="he_IL">
@@ -67,10 +68,10 @@
     }]
   }
   </script>
-  <script type="module" crossorigin src="./assets/main-BFLi-32r.js"></script>
+  <script type="module" crossorigin src="./assets/main-Dq21bocS.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/gsap-Dm7UF3sG.js">
-  <link rel="modulepreload" crossorigin href="./assets/chrome-KVpCojoI.js">
-  <link rel="stylesheet" crossorigin href="./assets/chrome-4xV9Kn2J.css">
+  <link rel="modulepreload" crossorigin href="./assets/chrome-D1KR6vSi.js">
+  <link rel="stylesheet" crossorigin href="./assets/chrome-zQBS3l50.css">
 </head>
 <body>
   <a class="skip" href="#main">דילוג לתוכן</a>
@@ -81,9 +82,10 @@
   <header class="bar">
     <nav class="bar__nav" id="nav" aria-label="ניווט ראשי">
       <a href="#dishes">המנות</a>
-      <a href="menu.html">התפריט המלא</a>
+      <a href="menu.html">תפריט</a>
       <a href="gallery.html">גלריה</a>
       <a href="#home">אוכל של בית</a>
+      <a href="#catering">קייטרינג</a>
       <a href="#reviews">ביקורות</a>
       <a href="#visit">איך מגיעים</a>
     </nav>
@@ -120,18 +122,7 @@
       </div>
     </section>
 
-    <!-- 2. a calm page: who we are, in one sentence, beside one tall photograph of the grill -->
-    <section class="about" aria-labelledby="about-title">
-      <div class="wrap about__grid">
-        <div class="about__copy">
-          <h2 class="display" id="about-title" data-split>סטקייה ומטבח ביתי, בקניון G ביקנעם.</h2>
-          <p data-rise>בוחרים שיפוד ומקבלים אותו בצלחת, או בלאפה, בבאגט או בפיתה. לצד המנגל מתבשלים כאן סירים, ומנות היום מתחלפות.</p>
-        </div>
-        <figure class="about__photo" data-par><img src="img/home-sides-1200.webp" srcset="img/home-sides-640.webp 640w, img/home-sides-1200.webp 1200w, img/home-sides-2000.webp 2000w" sizes="(min-width: 900px) 46vw, 100vw" width="1200" height="800" alt="תבשילי בית: קציצות ברוטב, אורז, אפונה ותפוחי אדמה" loading="lazy"></figure>
-      </div>
-    </section>
-
-    <!-- 3. the peak: four plates, one at a time. Each is a film of the camera going round the real plate;
+    <!-- 2. the peak: four plates, one at a time. Each is a film of the camera going round the real plate;
          the scroll (or a drag with the mouse) turns it, then the next plate takes its place. -->
     <section class="tall dish" id="dishes" aria-labelledby="dish-title">
       <div class="sticky">
@@ -156,7 +147,7 @@
       </div>
     </section>
 
-    <!-- 3b. one real 3D plate the visitor turns with a finger or the mouse (approved by Ori 2026-11-29).
+    <!-- 3. one real 3D plate the visitor turns with a finger or the mouse (approved by Ori 2026-11-29).
          three.js and the model (model/kebab-rice.glb) are fetched only when the section comes near (site.js). -->
     <section class="spin" id="spin" aria-labelledby="spin-title">
       <div class="wrap spin__grid">
@@ -179,18 +170,7 @@
       </div>
     </section>
 
-    <!-- 5. the menu has its own page: here, the dishes' names run past in two rows, and one way in -->
-    <section class="tease" id="menu" aria-labelledby="tease-title">
-      <p class="tease__row" aria-hidden="true"><span>שיפודי פרגית · קבב · חזה עוף · מרגז · כבד עוף · שניצל · שיפודי פרגית · קבב · חזה עוף · מרגז · כבד עוף · שניצל ·</span></p>
-      <div class="wrap tease__copy">
-        <h2 class="display" id="tease-title" data-split>כל התפריט, בעמוד אחד.</h2>
-        <p data-rise>שיפודים בצלחת או בלחם, עיקריות של בית שמתחלפות, ושתייה.</p>
-        <a class="btn" href="menu.html" data-rise>לתפריט המלא</a>
-      </div>
-      <p class="tease__row tease__row--line" aria-hidden="true"><span>קציצות ברוטב · דג פילה · עוף מוקפץ · כרעיים בתנור · קובה · לאפה · באגט · פיתה · קציצות ברוטב · דג פילה · עוף מוקפץ · כרעיים בתנור · קובה ·</span></p>
-    </section>
-
-    <!-- 6. home cooking: the page stops going down and the pots pass sideways -->
+    <!-- 5. home cooking: the page stops going down and the pots pass sideways -->
     <section class="pan" id="home" aria-labelledby="home-title">
       <div class="pan__pin">
         <header class="pan__head wrap">
@@ -209,13 +189,34 @@
       </div>
     </section>
 
-    <!-- 7. the whole table: the camera glides over the plate and its salads -->
-    <section class="tall film spread" aria-labelledby="spread-title">
-      <div class="sticky">
-        <img class="fill cover still" src="film/table.jpg" width="1920" height="1080" alt="" aria-hidden="true" loading="lazy"><canvas class="fill cover seq" data-seq="table" aria-hidden="true"></canvas>
-        <div class="caps">
-          <div><h2 id="spread-title">פותחים שולחן.</h2><p>צלחת אחת, וסביבה כל הסלטים.</p></div>
+    <!-- 6. catering: the same grill and pots, for a table at home or at work. The number is the catering line
+         (as in the footer); the shiva review in the reviews below is a real catering order. -->
+    <section class="cater" id="catering" aria-labelledby="cater-title">
+      <div class="wrap cater__grid">
+        <figure class="cater__photo" data-par><img src="img/table-kebab-1200.webp" srcset="img/table-kebab-640.webp 640w, img/table-kebab-1200.webp 1200w, img/table-kebab-2000.webp 2000w" sizes="(min-width: 900px) 54vw, 100vw" width="1200" height="800" alt="שולחן ערוך: צלחת קבב עם אורז ואפונה, וסביבה קערות סלטים" loading="lazy"></figure>
+        <div class="cater__copy">
+          <p class="kicker" data-rise>קייטרינג</p>
+          <h2 class="display" id="cater-title" data-split>השולחן של שמוליק, אצלכם.</h2>
+          <p data-rise>אירוח בבית, ישיבה בעבודה, ימי שבעה או ארוחה משפחתית. השיפודים מהמנגל, התבשילים מהסירים והסלטים, באותו טעם כמו במסעדה.</p>
+          <ul class="cater__list" data-rise>
+            <li>שיפודים על האש: פרגית, קבב, חזה עוף, מרגז וכבד עוף</li>
+            <li>עיקריות של בית ותוספות חמות</li>
+            <li>סלטים טריים</li>
+            <li>חמגשיות אישיות, נוחות לעבודה</li>
+          </ul>
+          <div class="cater__actions" data-rise><a class="btn" href="tel:0506672228"><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>להזמנת קייטרינג <bdi dir="ltr">050-6672228</bdi></a></div>
         </div>
+      </div>
+    </section>
+
+    <!-- 7. a calm page: who we are, in one sentence, beside one tall photograph of the grill -->
+    <section class="about" aria-labelledby="about-title">
+      <div class="wrap about__grid">
+        <div class="about__copy">
+          <h2 class="display" id="about-title" data-split>סטקייה ומטבח ביתי, בקניון G ביקנעם.</h2>
+          <p data-rise>בוחרים שיפוד ומקבלים אותו בצלחת, או בלאפה, בבאגט או בפיתה. לצד המנגל מתבשלים כאן סירים, ומנות היום מתחלפות.</p>
+        </div>
+        <figure class="about__photo" data-par><img src="img/home-sides-1200.webp" srcset="img/home-sides-640.webp 640w, img/home-sides-1200.webp 1200w, img/home-sides-2000.webp 2000w" sizes="(min-width: 900px) 46vw, 100vw" width="1200" height="800" alt="תבשילי בית: קציצות ברוטב, אורז, אפונה ותפוחי אדמה" loading="lazy"></figure>
       </div>
     </section>
 
@@ -244,10 +245,21 @@
       </div>
     </section>
 
-    <!-- 9. the close: back at the grill, and one thing to do -->
-    <section class="tall film close" id="visit" aria-labelledby="visit-title">
-      <div class="sticky">
-        <img class="fill cover still" src="film/skewers.jpg" width="1920" height="1080" alt="" aria-hidden="true" loading="lazy"><canvas class="fill cover seq" data-seq="skewers" aria-hidden="true"></canvas>
+    <!-- 9. the menu has its own page: here, the dishes' names run past in two rows, and one way in -->
+    <section class="tease" id="menu" aria-labelledby="tease-title">
+      <p class="tease__row" aria-hidden="true"><span>שיפודי פרגית · קבב · חזה עוף · מרגז · כבד עוף · שניצל · שיפודי פרגית · קבב · חזה עוף · מרגז · כבד עוף · שניצל ·</span></p>
+      <div class="wrap tease__copy">
+        <h2 class="display" id="tease-title" data-split>כל התפריט, בעמוד אחד.</h2>
+        <p data-rise>שיפודים בצלחת או בלחם, עיקריות של בית שמתחלפות, ושתייה.</p>
+        <a class="btn" href="menu.html" data-rise>לתפריט המלא</a>
+      </div>
+      <p class="tease__row tease__row--line" aria-hidden="true"><span>קציצות ברוטב · דג פילה · עוף מוקפץ · כרעיים בתנור · קובה · לאפה · באגט · פיתה · קציצות ברוטב · דג פילה · עוף מוקפץ · כרעיים בתנור · קובה ·</span></p>
+    </section>
+
+    <!-- 10. the close: back at the grill (a still photograph now, not a film), and one thing to do -->
+    <section class="close" id="visit" aria-labelledby="visit-title">
+      <div class="close__stage">
+        <img class="fill cover close__bg" src="film/skewers.jpg" width="1920" height="1080" alt="" aria-hidden="true" loading="lazy">
         <div class="close__card">
           <h2 id="visit-title">רעבים?</h2>
           <p>ראשון עד חמישי, <bdi dir="ltr">11:30–16:00</bdi>. התמר 2, קניון G, יקנעם עילית.</p>
@@ -314,6 +326,6 @@
   </div>
   <button class="to-top" type="button" aria-label="חזרה לראש העמוד"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
 
-
+
 </body>
 </html>
